@@ -1,0 +1,7 @@
+.env
+.venv/
+my_vectordb/
+__pycache__/
+*.pdf
+*.json
+uv.lock

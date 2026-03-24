@@ -1,0 +1,17 @@
+[project]
+name = "my-ai-lab"
+version = "0.1.0"
+description = "AI Engineering Learning"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "chromadb>=1.5.5",
+    "groq>=1.1.1",
+    "httpx>=0.28.1",
+    "numpy>=2.4.3",
+    "pypdf>=6.9.1",
+    "python-dotenv>=1.0.1",
+    "sentence-transformers>=5.3.0",
+    "streamlit>=1.55.0",
+    "torch>=2.10.0",
+]
